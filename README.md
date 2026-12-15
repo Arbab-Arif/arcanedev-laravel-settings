@@ -1,3 +1,15 @@
+# ARCANEDEV Laravel Settings
+
+Follow a setting from the [service provider](src/SettingsServiceProvider.php) to the [settings manager](src/SettingsManager.php). The [contracts](src/Contracts/) define the interfaces implemented by the [stores](src/Stores/).
+
+For configuration changes, compare the [configuration files](config/) with the [tests](tests/). The upstream documentation below covers installation and usage.
+
+## Project origin
+
+This is a fork of [ARCANEDEV/LaravelSettings](https://github.com/ARCANEDEV/LaravelSettings). Credit for the original code and examples belongs to the upstream contributors. Follow the upstream project for current releases and support.
+
+---
+
 # LaravelSettings [![Packagist License][badge_license]](LICENSE.md) [![For Laravel][badge_laravel]][link-github-repo]
 
 [![Github Workflow Status][badge_build]][link-github-status]
